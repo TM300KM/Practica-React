@@ -1,0 +1,17 @@
+.btn {
+  padding: 20px 20px;
+  background-color: #2563eb; /* Azul */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 7px; /* Normal */
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+}
+
+.btn-rounded {
+  border-radius: 9999px; /* Hace el botón circular */
+}
